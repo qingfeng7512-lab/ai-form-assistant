@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>非 form 弹窗扫描回归样例</title><style>body{font:16px system-ui;margin:30px}dialog{width:min(600px,85vw);padding:24px}label{display:block;margin:12px 0}textarea,input{display:block;width:95%;padding:8px}</style>
+<form><label>列表搜索<input placeholder="搜索工单"></label></form>
+<button id="open">提单</button>
+<div id="ticket" role="dialog" aria-modal="true" aria-labelledby="heading" hidden style="position:fixed;left:20px;top:90px;width:55%;padding:24px;background:white;border:1px solid #ccc">
+<h2 id="heading">新建 IT 服务请求</h2>
+<div><label>工单标题 *</label><input placeholder="请填写工单标题"></div>
+<div><label>详细描述 *</label><textarea placeholder="请说明现象、影响范围、涉及系统和期望结果"></textarea></div>
+<div><label>计划截止日期</label><input type="date" aria-label="计划截止日期"></div>
+<div><input type="password" placeholder="密码"></div>
+<div><input></div>
+<button id="close">关闭</button></div>
+<script>document.querySelector("#open").onclick=()=>document.querySelector("#ticket").hidden=false;document.querySelector("#close").onclick=()=>document.querySelector("#ticket").hidden=true;</script></html>
